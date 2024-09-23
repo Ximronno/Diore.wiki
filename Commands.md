@@ -10,7 +10,7 @@ Syntax: `<this>` indicates a required argument, `[this]` is an optional argument
 |----------|----------|----------|
 | `/balance` or `/balance info`|Shows balance information, and opens main menu|diore.balance|
 | `/balance help`| Shows all subcommands of /balance|diore.balance.help|
-| `/balance leaderboard`|Shows top 5 richest accounts|diore.balance.leaderboard|
+| `/balance leaderboard [sortType]`|Shows top 5 richest accounts|diore.balance.leaderboard|
 | `/balance locale <language>`|Changes your personal language used for messages and menus. Must be a valid language code (see tab completion).|diore.balance.locale|
 | `/balance private <bool>`|Sets the privacy of your account, if `true`, than nobody can see your balance amount, if `false`, everybody can see your balance|diore.balance.privacy|
 | `/balance deposit <amount>`|Deposits your currency to your account|diore.balance.deposit|
