@@ -16,4 +16,5 @@ The main `config.yml` file is miscellaneous config options related to storage/da
 
 ### Messages
 > Main article: [Messages](https://github.com/Ximronno/Diore/wiki/Messages)
-The `messsages/` folder contains config file for each language. The name of the file is the name of the language it corresponds to.
+
+The `messages/` folder contains config file for each language. The name of the file is the name of the language it corresponds to.
