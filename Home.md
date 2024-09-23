@@ -4,7 +4,7 @@ Diore is a Minecraft plugin that add economy based on diamond ores. Developed fo
 Support from the developer is provided in [GitHub Issues](https://github.com/Ximronno/Diore/issues), where users can also give suggestions and report bugs.
 
 ## Overview
-Players can participate in an economy driven by diamond ores, mining and trading to gain in-game wealth. Diamond ores serve as the core currency, with players mining them to earn income or trading them with others. The plugin features an inventory GUI, accessible with the **/balance** command, where players can view their balance, transaction history, make transactions, see leaders and change their language. Players can choose to keep their balance private, preventing it from appearing on leaderboards. Numerous commands and permissions allow server admins to manage players and control access to features.
+Players can participate in an economy driven by diamond ores, mining and trading to gain in-game wealth. Diamond ores serve as the core currency, with players mining them to earn income or trading them with others. The plugin features an inventory GUI, accessible with the `/balance` command, where players can view their balance, transaction history, make transactions, see leaders and change their language. Players can choose to keep their balance private, preventing it from appearing on leaderboards. Numerous commands and permissions allow server admins to manage players and control access to features.
 
 ## Configuration
 There are multiple configuration files in the plugins/Diore directory that are used to configure the plugin.
@@ -12,7 +12,7 @@ There are multiple configuration files in the plugins/Diore directory that are u
 ### Main Config
 > Main article: [Main config](https://github.com/Ximronno/Diore/wiki/Main-config)
 
-The main **config.yml** file is miscellaneous config options related to storage/database, external plugin hooks and more.
+The main `config.yml` file is miscellaneous config options related to storage/database, external plugin hooks and more.
 
 ### Messages
-The **messsages/** folder contains config file for each language. The name of the file is the name of the language it corresponds to.
+The `messsages/` folder contains config file for each language. The name of the file is the name of the language it corresponds to.
