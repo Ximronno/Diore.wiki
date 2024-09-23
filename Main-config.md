@@ -1,5 +1,5 @@
 # Main Config
-### Guide to the config.yml file
+#### Guide to the config.yml file
 
 The `config.yml` is the main plugin configuration file found in the `plugins/Diore` folder. It is used for general or miscellaneous config options related to storage/database, external plugin hooks and more.
 
