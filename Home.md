@@ -10,6 +10,8 @@ Players can participate in an economy driven by diamond ores, mining and trading
 There are multiple configuration files in the plugins/Diore directory that are used to configure the plugin.
 
 ### Main Config
+> Main article: [Main config](https://github.com/Ximronno/Diore/wiki/Main-config)
+
 The main **config.yml** file is miscellaneous config options related to storage/database, external plugin hooks and more.
 
 ### Messages
