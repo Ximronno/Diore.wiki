@@ -15,6 +15,8 @@ If an option you see in the config is missing, this page may not have been updat
 * `database` - Database name (must be created already)
 * `username` - SQL username
 * `password` - SQL password
+* `load_delay` - Number of ticks to delay loading data after a player joins, useful for syncing multiple servers to a single database.
+* `always_load_on_join` - If true, player data will always be loaded from the database when a player joins, regardless if it is already in memory.
 
 ### Saving
 `save:`
