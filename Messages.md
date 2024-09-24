@@ -2,7 +2,7 @@
 #### Guide to the messages files
 The `messages/` folder contains messages and translation files for languages. All content is translatable, including commands, menus, and chat. 
 
-The default language of the server can be set using the `lang.default` option in `config.yml`. If this does not set everyone to your preferred server language, players can run `/balance lang [language]` to set their own language, where [language] is a valid four-letter code that is in file name before `.yml`.
+The default language of the server can be set using the `lang.default` option in `config.yml`. If this does not set everyone to your preferred server language, players can run `/balance lang [language]` to set their own language, where `[language]` is a valid four-letter code that is in file name before `.yml`.
 
 ## Editing messages
 ### When editing messages, keep the following in mind:
