@@ -22,7 +22,7 @@ If an option you see in the config is missing, this page may not have been updat
 `save:`
 * `enabled`  -  Whether data for online players should save periodically instead of just when they log out. This is useful if you experience account data losses due to server crashes.
 * `cooldown_minutes`  - How often (in minutes) to auto-save.
-* `load_saved_accounts` - Preloads all saved accounts, for offline transactions and etc. Not suitable for large SMPs
+* `load_saved_accounts` - Preloads all saved accounts, for offline transactions and etc.
 * `max_saved_transactions` - Max saved transactions when using YML storage
 * `save_missing_paths` - Saves missing paths, should not save anything with default messages configs, helps with new languages creation
 
