@@ -16,3 +16,7 @@ Syntax: `<this>` indicates a required argument, `[this]` is an optional argument
 | `/balance deposit <amount>`|Deposits your currency to your account|diore.balance.deposit|
 | `/balance withdraw <amount>`|Withdraws your currency from your account|diore.balance.withdraw|
 | `/balance transfer <player> <amount>`|Transfers currency from your account to targeted account|diore.balance.transfer|
+| `/balance admin help`|Shows all useful information for /balance admin|diore.balance.admin.help|
+| `/balance admin add <player> <amount>`|Adds selected amount to selected player. Amount can be negative|diore.balance.admin.add|
+| `/balance admin set <player> <amount>`|Sets target balance to selected amount. Amount can be negative|diore.balance.admin.set|
+
