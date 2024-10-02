@@ -39,6 +39,11 @@ If an option you see in the config is missing, this page may not have been updat
 `console:`
 * `use_logger` - Whether to log almost every important action, like when saving account, load account, errors and more.
 
+### General
+`general:`
+* `max_withdraw` - Limits the amount that you can withdraw
+* `default_balance` - Default balance for new accounts 
+
 ### Without category
 * `diamond_nugget_name` - Diamond nugget item name, one diamond nugget is 1/10 of diamond ore
 * `use_diamonds` - If set to `true`, diamond ores get replaced with regular diamonds
