@@ -21,4 +21,7 @@ Permissions are used to grant or restrict access to commands.
 |diore.balance.deposit|`/balance deposit`|true|
 |diore.balance.withdraw|`/balance withdraw`|true|
 |diore.balance.transfer|`/balance transfer`|true|
+|diore.balance.admin|`/balance admin`|op|
+|diore.balance.admin.add|`/balance admin add`|op|
+|diore.balance.admin.set|`/balance admin set`|op|
 |diore.balance.*|Gives all subcommands and command permissions for `/balance`|op|
