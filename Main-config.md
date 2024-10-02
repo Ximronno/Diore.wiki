@@ -39,6 +39,12 @@ If an option you see in the config is missing, this page may not have been updat
 `console:`
 * `use_logger` - Whether to log almost every important action, like when saving account, load account, errors and more.
 
+### On death
+`on_death:`
+* `killer_steal` - If set to `true`, killer steals from killed balance
+* `steal_perc` - Percentage that killer steals from killed balance 
+* `min_amount_to_steal` - Minimum amount to steal from another player
+
 ### General
 `general:`
 * `max_withdraw` - Limits the amount that you can withdraw
