@@ -8,7 +8,7 @@ The API consists of just the `api` module.
 For now, Javadocs are not available
 
 ## Getting Started
-Release versions are published to the Maven central repository.
+Release versions are published to the Github Packages.
 
 ## Maven
 ```
