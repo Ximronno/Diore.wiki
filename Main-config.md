@@ -49,6 +49,7 @@ If an option you see in the config is missing, this page may not have been updat
 `general:`
 * `max_withdraw` - Limits the amount that you can withdraw
 * `default_balance` - Default balance for new accounts 
+* `enable_gui` - If set to `false`, in-game GUI's will not open
 
 ### Without category
 * `diamond_nugget_name` - Diamond nugget item name, one diamond nugget is 1/10 of diamond ore
